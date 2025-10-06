@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Awesome Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content container">
+      <p class="hero__eyebrow">Welcome to the future</p>
+      <h1 class="hero__title">My Awesome Project</h1>
+      <p class="hero__subtitle">A polished, single-page demo that showcases the creativity, craftsmanship, and core values behind this repository.</p>
+      <a class="btn" href="#about">Explore more</a>
+    </div>
+    <div class="hero__image" role="presentation">
+      <div class="hero__glow"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section section--light">
+      <div class="container">
+        <div class="section__header">
+          <h2>About this demo</h2>
+          <p>A clean layout, bold typography, and subtle motion effects combine to create a professional first impression.</p>
+        </div>
+        <div class="grid grid--two-columns">
+          <article class="card">
+            <h3>Purpose-built</h3>
+            <p>This static site demonstrates how the project can be presented to stakeholders, collaborators, or recruiters with minimal setup.</p>
+          </article>
+          <article class="card">
+            <h3>Ready to customize</h3>
+            <p>All content lives in HTML, CSS, and a lightweight JavaScript file that can be expanded with real data or integrated into any framework.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Highlights</h2>
+          <p>Three pillars define the experience delivered by the My Awesome Project demo.</p>
+        </div>
+        <div class="grid grid--three-columns">
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true">✨</span>
+            <h3>Delightful design</h3>
+            <p>Modern gradients, glassmorphism, and high-contrast text make the interface feel polished and premium.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true">⚡</span>
+            <h3>Fast &amp; lightweight</h3>
+            <p>The entire page is built without frameworks so it loads instantly and works offline once cached.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true">🛠️</span>
+            <h3>Developer friendly</h3>
+            <p>Clear structure, semantic elements, and accessible color contrasts mean it is easy to maintain and extend.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section section--light">
+      <div class="container">
+        <div class="section__header">
+          <h2>Roadmap</h2>
+          <p>A simple timeline to communicate the major phases of your project, with milestone cards you can personalize.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <h3>Phase 1 · Discovery</h3>
+              <p>Gather inspiration, define the problem statement, and align on goals with key stakeholders.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <h3>Phase 2 · Design</h3>
+              <p>Create wireframes, iterate on visual concepts, and validate the experience with early feedback.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <h3>Phase 3 · Build</h3>
+              <p>Transform approved designs into a fully responsive, accessible, and performant web product.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <h3>Phase 4 · Launch</h3>
+              <p>Ship with confidence, share the story, and keep the momentum going with continued improvements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>What people are saying</h2>
+          <p>Feedback from fictional teammates highlights the impact this project can deliver.</p>
+        </div>
+        <div class="grid grid--three-columns">
+          <figure class="testimonial">
+            <blockquote>
+              “The clarity of the presentation helped us secure buy-in from leadership within minutes.”
+            </blockquote>
+            <figcaption>Jordan Lee · Product Lead</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “We plugged in our real data and were up and running in less than an afternoon.”
+            </blockquote>
+            <figcaption>Priya Sharma · Engineering Manager</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “Clients love the polished look. It sets the tone for the premium services we offer.”
+            </blockquote>
+            <figcaption>Alex Martinez · Creative Director</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="section section--accent">
+      <div class="container section__header">
+        <h2>Ready to make it yours?</h2>
+        <p>Use this page as a starting point for presentations, marketing sites, or onboarding flows. Replace the copy, drop in your branding, and go live today.</p>
+        <a class="btn btn--inverted" href="#contact">Start customizing</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h2 class="footer__title">Stay in touch</h2>
+        <p>hello@myawesomeproject.dev</p>
+      </div>
+      <form class="footer__form" aria-label="Contact form">
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" type="email" name="email" placeholder="Enter your email" required />
+        <button type="submit" class="btn">Notify me</button>
+      </form>
+      <nav class="footer__links" aria-label="Footer links">
+        <a href="#about">About</a>
+        <a href="#features">Highlights</a>
+        <a href="#timeline">Roadmap</a>
+        <a href="#testimonials">Testimonials</a>
+      </nav>
+    </div>
+    <p class="footer__legal">© <span id="year"></span> My Awesome Project. Crafted with care for this demo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
